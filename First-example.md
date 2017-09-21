@@ -1,5 +1,3 @@
-# First example
-
 1) To run this example, Start Visual Studio and get the packages from NuGet Manager
 
 ![](Documentation_example_scr.png)
