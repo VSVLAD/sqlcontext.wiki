@@ -1,5 +1,3 @@
-# First example
-
 1) To run this example, Start Visual Studio and get the packages from NuGet Manager
 
 ![example_scr](https://user-images.githubusercontent.com/3996284/30698732-75702f22-9eeb-11e7-92a4-202c218fafe7.png)
