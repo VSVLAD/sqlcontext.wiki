@@ -1,4 +1,4 @@
-# First example
+# First example (for v2.3 but work >= v3.0)
 
 1) To run this example, Start Visual Studio and get the packages from NuGet Manager
 
